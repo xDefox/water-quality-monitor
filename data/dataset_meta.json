@@ -1,0 +1,27 @@
+{
+  "source": "Water Quality Portal (USGS / EPA / NWQMC)",
+  "source_url": "https://www.waterqualitydata.us",
+  "request_url": "https://www.waterqualitydata.us/data/Result/search?statecode=US%3A36&startDateLo=01-01-2020&startDateHi=12-31-2026&mimeType=csv&zip=yes&characteristicName=pH&characteristicName=Turbidity&characteristicName=Temperature%2C%20water",
+  "state": "US:36",
+  "period": {
+    "start": "2020-01-01",
+    "end": "2026-12-31"
+  },
+  "years": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "samples": 4096,
+  "sites": 372,
+  "fetched_at": "2026-12-25 12:42 UTC",
+  "parameters": {
+    "ph": "водородный показатель, ед. pH",
+    "turbidity": "мутность, NTU (FTU/FNU приведены как эквивалент)",
+    "temperature": "температура воды, °C"
+  }
+}
